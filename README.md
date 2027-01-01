@@ -14,6 +14,9 @@
 
 **[Modules](#zero-load-module-matrix) · [Design System](#titanium-design-system--typography) · [Build & Run](#windows--android-build-guide) · [Directory Map](#codebase-map) · [Download Package](#release-package-download)**
 
+[![Author](https://img.shields.io/badge/BUILT_BY-mxcro--exe-0F172A?style=for-the-badge&logo=github)](https://github.com/mxcro-exe)
+[![License](https://img.shields.io/badge/LICENSE-PROPRIETARY_%C2%A9_mxcro-EF4444?style=for-the-badge)](./LICENSE)
+
 </div>
 
 ---
@@ -119,7 +122,16 @@ MXCRO-Desk/
 > **Why is `MXCRO.DESK.zip` under GitHub Releases?** GitHub blocks pushing any single file larger than **100 MB** directly into a Git branch. The full **`MXCRO.DESK.zip` (`933.04 MB`)** package lives in the **Releases (`v1.0-release`)** tab of this exact same repository, right alongside the live source code above.
 
 - **Download:** [MXCRO-Desk `v1.0-release` (`MXCRO.DESK.zip` · 933.04 MB)](https://github.com/mxcro-exe/MXCRO-Desk/releases/tag/v1.0-release)
-- **License:** MIT (`LICENSE`) · Local build artifacts (`.dart_tool/`, `build/`, `android/.gradle/`, `local.properties`) stay cleanly ignored in Git.
+- **License:** Proprietary — All Rights Reserved © mxcro (`LICENSE`) · Local build artifacts (`.dart_tool/`, `build/`, `android/.gradle/`, `local.properties`) stay cleanly ignored in Git.
+
+---
+
+## License & Author
+
+**Built & Maintained by [mxcro (`mxcro-exe`)](https://github.com/mxcro-exe)**  
+**Copyright © 2026–2027 mxcro (mxcro-exe). All Rights Reserved.**
+
+This project (*MXCRO Desk — Cross-Platform Notes, Tasks & Widgets Suite*) is distributed under a **Proprietary Software License — All Rights Reserved**. See [`LICENSE`](./LICENSE) for full terms, third-party exclusions, and authorization contact details.
 
 <div align="center">
 <br/>
