@@ -1,0 +1,53 @@
+name: mxcro_desk
+description: "MXCRO Desk — Offline-first Apple-style Notes, Tasks, Alarms, Desktop Widgets & Vibe-Coder Suite."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_ui: ^1.0.0
+  cupertino_icons: ^1.0.9
+  flutter_riverpod: ^3.0.0
+  flutter_svg: ^2.5.1
+  ffi: ^2.1.3
+  lucide_icons_flutter: ^4.0.5
+  # Stage 2 — Drift SQLite (zero-plugin: Windows uses bundled sqlite3.dll, Android uses Maven sqlite3-native-library)
+  drift: ^2.21.0
+  sqlite3: ^2.5.4
+  path: ^1.9.0
+  # Stage 2 — Utilities
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  collection: ^1.19.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.13
+  drift_dev: ^2.21.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
+    - assets/icons/
+  fonts:
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+        - asset: assets/fonts/PlusJakartaSans-Italic.ttf
+          style: italic
+    - family: NotoSansTamil
+      fonts:
+        - asset: assets/fonts/NotoSansTamil-Variable.ttf
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono-Variable.ttf
+        - asset: assets/fonts/JetBrainsMono-Italic.ttf
+          style: italic

@@ -1,0 +1,25 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191B22"/>
+      <stop offset="100%" stop-color="#0A0A0D"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="256" y1="16" x2="256" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#0A84FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="cobalt" x1="140" y1="140" x2="372" y2="372" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4DA3FF"/>
+      <stop offset="100%" stop-color="#0A84FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="472" height="472" rx="112" fill="url(#bg)"/>
+  <rect x="21" y="21" width="470" height="470" rx="111" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="40" y="40" width="432" height="432" rx="94" fill="#12141A" fill-opacity="0.72" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"/>
+  <!-- Minimalist Desk/Layer Geometric Monogram -->
+  <path d="M136 184C136 157.49 157.49 136 184 136H328C354.51 136 376 157.49 376 184V212C376 220.837 368.837 228 360 228H152C143.163 228 136 220.837 136 212V184Z" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <path d="M136 276C136 267.163 143.163 260 152 260H268C276.837 260 284 267.163 284 276V360C284 368.837 276.837 376 268 376H184C157.49 376 136 354.51 136 328V276Z" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="312" y="260" width="64" height="116" rx="22" fill="url(#cobalt)"/>
+  <circle cx="344" cy="296" r="10" fill="#FFFFFF"/>
+</svg>
