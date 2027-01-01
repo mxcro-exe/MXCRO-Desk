@@ -1,130 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="MXCRO DESK">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="MXCRO Desk Animated Titanium Showcase">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A0A0D"/>
-      <stop offset="55%" stop-color="#0C1726"/>
-      <stop offset="100%" stop-color="#0A0A0D"/>
+    <linearGradient id="mxdBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A0F"/>
+      <stop offset="50%" stop-color="#0C1322"/>
+      <stop offset="100%" stop-color="#090A0F"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+    <radialGradient id="mxdHalo" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mxdRim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0A84FF"/>
-      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#7DD3FC"/>
       <stop offset="100%" stop-color="#0A84FF"/>
-      <animate attributeName="x1" values="-50%;50%;-50%" dur="9s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="150%;250%;150%" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x1" values="-40%;60%;-40%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="140%;240%;140%" dur="8s" repeatCount="indefinite"/>
     </linearGradient>
-    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="scan" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#0A84FF" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    <linearGradient id="mxdGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.12)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.03)"/>
     </linearGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="mxdGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="cardClip"><rect x="12" y="12" width="1176" height="336" rx="22"/></clipPath>
+    <clipPath id="mxdClip"><rect x="10" y="10" width="1180" height="360" rx="28"/></clipPath>
   </defs>
-
-  <g clip-path="url(#cardClip)">
-    <rect x="12" y="12" width="1176" height="336" fill="url(#bg)"/>
-    <rect x="12" y="12" width="1176" height="336" fill="url(#grid)">
-      <animateTransform attributeName="transform" type="translate" values="0,0; -40,40; 0,0" dur="22s" repeatCount="indefinite"/>
-    </rect>
-
-    <circle cx="240" cy="120" r="240" fill="url(#orb1)">
-      <animate attributeName="cx" values="200;420;200" dur="14s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="100;180;100" dur="11s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="940" cy="210" r="260" fill="url(#orb2)">
-      <animate attributeName="cx" values="980;820;980" dur="16s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="220;130;220" dur="12s" repeatCount="indefinite"/>
-    </circle>
-
-    <rect x="12" y="-60" width="1176" height="60" fill="url(#scan)">
-      <animate attributeName="y" values="-60;360;-60" dur="7.5s" repeatCount="indefinite"/>
-    </rect>
-
-    
-      <g transform="translate(950,152)">
-        <rect x="-86" y="-86" width="172" height="172" rx="38" fill="none" stroke="#0A84FF" stroke-width="2" stroke-opacity="0.45">
-          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
-        </rect>
-        <rect x="-64" y="-64" width="128" height="128" rx="30" fill="rgba(10,132,255,0.12)" stroke="#38BDF8" stroke-width="2">
-          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
-        </rect>
-        <rect x="-40" y="-14" width="80" height="28" rx="14" fill="#0A0A0D" stroke="#0A84FF" stroke-width="2" filter="url(#glow)">
-          <animate attributeName="width" values="72;96;72" dur="3.4s" repeatCount="indefinite"/>
-          <animate attributeName="x" values="-36;-48;-36" dur="3.4s" repeatCount="indefinite"/>
-        </rect>
-        <circle cx="-18" cy="0" r="5" fill="#38BDF8"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
-        <rect x="-4" y="-3" width="32" height="6" rx="3" fill="#0A84FF" opacity="0.9"/>
-      </g>
-
-    <g fill="#0A84FF" opacity="0.65">
-      <circle cx="140" cy="60" r="2"><animate attributeName="cy" values="80;40;80" dur="5s" repeatCount="indefinite"/></circle>
-      <circle cx="480" cy="90" r="1.5" fill="#38BDF8"><animate attributeName="cy" values="100;50;100" dur="6.2s" repeatCount="indefinite"/></circle>
-      <circle cx="670" cy="220" r="2"><animate attributeName="cy" values="235;190;235" dur="4.8s" repeatCount="indefinite"/></circle>
-      <circle cx="760" cy="70" r="1.8" fill="#38BDF8"><animate attributeName="cy" values="90;50;90" dur="7s" repeatCount="indefinite"/></circle>
+  <g clip-path="url(#mxdClip)">
+    <rect x="10" y="10" width="1180" height="360" fill="url(#mxdBg)"/>
+    <ellipse cx="600" cy="175" rx="520" ry="200" fill="url(#mxdHalo)">
+      <animate attributeName="rx" values="490;560;490" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
+    <!-- Floating Dynamic Island Live Activity Pill -->
+    <g transform="translate(600,56)" filter="url(#mxdGlow)">
+      <rect x="-126" y="-17" width="252" height="34" rx="17" fill="#050608" stroke="url(#mxdRim)" stroke-width="1.6">
+        <animate attributeName="width" values="244;286;244" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="x" values="-122;-143;-122" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="-96" cy="0" r="5" fill="#10B981"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+      <text x="0" y="4.5" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#E2E8F0">FLUTTER 3.50 · RIVERPOD 3.X · IMPELLER</text>
     </g>
-
-    <g transform="translate(92, 62)">
-      <rect width="276" height="28" rx="14" fill="rgba(255,255,255,0.06)" stroke="#0A84FF" stroke-opacity="0.55" stroke-width="1"/>
-      <circle cx="16" cy="14" r="4.5" fill="#0A84FF" filter="url(#glow)">
-        <animate attributeName="r" values="3.5;5.2;3.5" dur="1.8s" repeatCount="indefinite"/>
-      </circle>
-      <text x="30" y="18.5" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#E2E8F0">LIVE · FLUTTER + RIVERPOD 3.X</text>
+    <!-- Left Pinned Glass Widget: Tasks -->
+    <g transform="translate(56,120)">
+      <animateTransform attributeName="transform" type="translate" values="56,120;56,112;56,120" dur="6s" repeatCount="indefinite"/>
+      <rect width="232" height="154" rx="22" fill="url(#mxdGlass)" stroke="rgba(125,211,252,0.28)" stroke-width="1.2"/>
+      <rect x="16" y="16" width="66" height="18" rx="9" fill="rgba(10,132,255,0.25)"/>
+      <text x="49" y="28.5" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="700" fill="#7DD3FC">PINNED</text>
+      <text x="16" y="54" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Daily Glass Widget</text>
+      <circle cx="24" cy="78" r="5" fill="#10B981"/><text x="38" y="82" font-family="Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Drift SQLite FTS5</text>
+      <circle cx="24" cy="102" r="5" fill="#0A84FF"/><text x="38" y="106" font-family="Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">LAN UDP 47473 Sync</text>
+      <circle cx="24" cy="126" r="5" fill="#F59E0B"><animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/></circle>
+      <text x="38" y="130" font-family="Segoe UI, sans-serif" font-size="11.5" fill="#CBD5E1">Zero-Load Off-Switch</text>
     </g>
-
-    <text x="92" y="170" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.2" fill="#FFFFFF" filter="url(#glow)">MXCRO DESK</text>
-    <rect x="92" y="186" width="210" height="4" rx="2" fill="url(#accent)">
-      <animate attributeName="width" values="120;320;120" dur="6s" repeatCount="indefinite"/>
-    </rect>
-    <text x="92" y="226" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="19" font-weight="500" fill="rgba(226,232,240,0.86)">Offline-First Notes, Tasks, Widgets &amp; Vibe-Coder Suite · Windows + Android</text>
-
-    
-    <g transform="translate(92, 272)">
-      <rect width="218" height="44" rx="10" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-      <circle cx="18" cy="22" r="4" fill="#0A84FF">
-        <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
-      </circle>
-      <text x="32" y="18" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="9.5" letter-spacing="1.4" fill="rgba(226,232,240,0.62)">STACK</text>
-      <text x="32" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700" fill="#F8FAFC">Flutter · Riverpod</text>
+    <!-- Right Pinned Glass Widget: Bilingual + Audio -->
+    <g transform="translate(912,120)">
+      <animateTransform attributeName="transform" type="translate" values="912,120;912,128;912,120" dur="6.8s" repeatCount="indefinite"/>
+      <rect width="232" height="154" rx="22" fill="url(#mxdGlass)" stroke="rgba(125,211,252,0.28)" stroke-width="1.2"/>
+      <rect x="16" y="16" width="84" height="18" rx="9" fill="rgba(16,185,129,0.2)"/>
+      <text x="58" y="28.5" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="700" fill="#6EE7B7">EN + TAMIL</text>
+      <text x="16" y="54" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Dual Native Host</text>
+      <text x="16" y="80" font-family="JetBrains Mono, monospace" font-size="10.8" fill="#93C5FD">WIN32  C++ · Layered HWND</text>
+      <text x="16" y="102" font-family="JetBrains Mono, monospace" font-size="10.8" fill="#93C5FD">KOTLIN · Alarm + Biometric</text>
+      <text x="16" y="124" font-family="JetBrains Mono, monospace" font-size="10.8" fill="#CBD5E1">7 WAV Chimes · 3 Fonts</text>
     </g>
-    <g transform="translate(340, 272)">
-      <rect width="218" height="44" rx="10" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-      <circle cx="18" cy="22" r="4" fill="#0A84FF">
-        <animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/>
-      </circle>
-      <text x="32" y="18" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="9.5" letter-spacing="1.4" fill="rgba(226,232,240,0.62)">PLATFORMS</text>
-      <text x="32" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700" fill="#F8FAFC">Win EXE · Android APK</text>
-    </g>
-    <g transform="translate(588, 272)">
-      <rect width="218" height="44" rx="10" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-      <circle cx="18" cy="22" r="4" fill="#0A84FF">
-        <animate attributeName="opacity" values="1;0.25;1" dur="3.0s" repeatCount="indefinite"/>
-      </circle>
-      <text x="32" y="18" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="9.5" letter-spacing="1.4" fill="rgba(226,232,240,0.62)">PACKAGE</text>
-      <text x="32" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700" fill="#F8FAFC">933 MB Release</text>
-    </g>
-    <g transform="translate(836, 272)">
-      <rect width="218" height="44" rx="10" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-      <circle cx="18" cy="22" r="4" fill="#0A84FF">
-        <animate attributeName="opacity" values="1;0.25;1" dur="3.4s" repeatCount="indefinite"/>
-      </circle>
-      <text x="32" y="18" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="9.5" letter-spacing="1.4" fill="rgba(226,232,240,0.62)">SYNC</text>
-      <text x="32" y="34" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700" fill="#F8FAFC">Zero-Load Modules</text>
+    <!-- Centered Hero Typography -->
+    <text x="600" y="178" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="76" font-weight="800" letter-spacing="-2.4" fill="#FFFFFF" filter="url(#mxdGlow)">MXCRO DESK</text>
+    <text x="600" y="216" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="18.5" font-weight="500" fill="rgba(226,232,240,0.86)">Offline-First Notes · NLP Tasks · Glass Widgets · Vibe-Coder Suite</text>
+    <text x="600" y="244" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12.5" letter-spacing="1.6" fill="#7DD3FC">WINDOWS EXE  +  ANDROID APK  ·  ONE SHARED CODEBASE</text>
+    <!-- Dock Pills Bottom -->
+    <g transform="translate(600,318)">
+      <rect x="-320" y="-22" width="640" height="44" rx="22" fill="rgba(19,20,26,0.78)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+      <text x="-235" y="4" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">OLED #0A0A0D</text>
+      <circle cx="-156" cy="0" r="2.5" fill="#0A84FF"/>
+      <text x="-82" y="4" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">FTS5 + WAL</text>
+      <circle cx="-8" cy="0" r="2.5" fill="#0A84FF"/>
+      <text x="74" y="4" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">DECOY PIN VAULT</text>
+      <circle cx="160" cy="0" r="2.5" fill="#0A84FF"/>
+      <text x="238" y="4" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" fill="#7DD3FC">933 MB ZIP</text>
     </g>
   </g>
-
-  <rect x="12" y="12" width="1176" height="336" rx="22" fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.78"/>
+  <rect x="10" y="10" width="1180" height="360" rx="28" fill="none" stroke="url(#mxdRim)" stroke-width="2" stroke-opacity="0.72"/>
 </svg>
